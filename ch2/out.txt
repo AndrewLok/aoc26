@@ -1,0 +1,2145 @@
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to o -> b, v, r, o, Arrived at o with distance 4
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to g -> y, g, Arrived at g with distance 2
+Travelling to v -> b, v, Arrived at v with distance 2
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to o -> b, v, r, o, Arrived at o with distance 4
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to r -> r, Arrived at r with distance 1
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to g -> o, y, g, Arrived at g with distance 3
+Travelling to r -> b, v, r, Arrived at r with distance 3
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to r -> b, v, r, Arrived at r with distance 3
+Travelling to v -> o, y, g, b, v, Arrived at v with distance 5
+Travelling to g -> r, o, y, g, Arrived at g with distance 4
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to v -> b, v, Arrived at v with distance 2
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to r -> r, Arrived at r with distance 1
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to v -> b, v, Arrived at v with distance 2
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to o -> b, v, r, o, Arrived at o with distance 4
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to v -> o, y, g, b, v, Arrived at v with distance 5
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to r -> b, v, r, Arrived at r with distance 3
+Travelling to g -> o, y, g, Arrived at g with distance 3
+Travelling to r -> b, v, r, Arrived at r with distance 3
+Travelling to g -> o, y, g, Arrived at g with distance 3
+Travelling to v -> b, v, Arrived at v with distance 2
+Travelling to g -> r, o, y, g, Arrived at g with distance 4
+Travelling to o -> b, v, r, o, Arrived at o with distance 4
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to v -> b, v, Arrived at v with distance 2
+Travelling to g -> r, o, y, g, Arrived at g with distance 4
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to g -> y, g, Arrived at g with distance 2
+Travelling to v -> b, v, Arrived at v with distance 2
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to r -> r, Arrived at r with distance 1
+Travelling to v -> o, y, g, b, v, Arrived at v with distance 5
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to r -> r, Arrived at r with distance 1
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to g -> o, y, g, Arrived at g with distance 3
+Travelling to o -> b, v, r, o, Arrived at o with distance 4
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to v -> o, y, g, b, v, Arrived at v with distance 5
+Travelling to r -> r, Arrived at r with distance 1
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to r -> r, Arrived at r with distance 1
+Travelling to v -> o, y, g, b, v, Arrived at v with distance 5
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to r -> r, Arrived at r with distance 1
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to o -> b, v, r, o, Arrived at o with distance 4
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to v -> b, v, Arrived at v with distance 2
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to g -> r, o, y, g, Arrived at g with distance 4
+Travelling to o -> b, v, r, o, Arrived at o with distance 4
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to r -> r, Arrived at r with distance 1
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to g -> r, o, y, g, Arrived at g with distance 4
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to r -> r, Arrived at r with distance 1
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to g -> r, o, y, g, Arrived at g with distance 4
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to g -> r, o, y, g, Arrived at g with distance 4
+Travelling to r -> b, v, r, Arrived at r with distance 3
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to g -> r, o, y, g, Arrived at g with distance 4
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to g -> r, o, y, g, Arrived at g with distance 4
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to v -> b, v, Arrived at v with distance 2
+Travelling to r -> r, Arrived at r with distance 1
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to g -> y, g, Arrived at g with distance 2
+Travelling to o -> b, v, r, o, Arrived at o with distance 4
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to g -> y, g, Arrived at g with distance 2
+Travelling to v -> b, v, Arrived at v with distance 2
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to r -> r, Arrived at r with distance 1
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to v -> o, y, g, b, v, Arrived at v with distance 5
+Travelling to g -> r, o, y, g, Arrived at g with distance 4
+Travelling to v -> b, v, Arrived at v with distance 2
+Travelling to g -> r, o, y, g, Arrived at g with distance 4
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to v -> b, v, Arrived at v with distance 2
+Travelling to r -> r, Arrived at r with distance 1
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to g -> o, y, g, Arrived at g with distance 3
+Travelling to r -> b, v, r, Arrived at r with distance 3
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to g -> y, g, Arrived at g with distance 2
+Travelling to v -> b, v, Arrived at v with distance 2
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to v -> o, y, g, b, v, Arrived at v with distance 5
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to r -> r, Arrived at r with distance 1
+Travelling to v -> o, y, g, b, v, Arrived at v with distance 5
+Travelling to r -> r, Arrived at r with distance 1
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to g -> y, g, Arrived at g with distance 2
+Travelling to o -> b, v, r, o, Arrived at o with distance 4
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to r -> r, Arrived at r with distance 1
+Travelling to g -> o, y, g, Arrived at g with distance 3
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to g -> r, o, y, g, Arrived at g with distance 4
+Travelling to o -> b, v, r, o, Arrived at o with distance 4
+Travelling to g -> y, g, Arrived at g with distance 2
+Travelling to o -> b, v, r, o, Arrived at o with distance 4
+Travelling to g -> y, g, Arrived at g with distance 2
+Travelling to o -> b, v, r, o, Arrived at o with distance 4
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to g -> o, y, g, Arrived at g with distance 3
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to v -> b, v, Arrived at v with distance 2
+Travelling to r -> r, Arrived at r with distance 1
+Travelling to v -> o, y, g, b, v, Arrived at v with distance 5
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to r -> r, Arrived at r with distance 1
+Travelling to v -> o, y, g, b, v, Arrived at v with distance 5
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to v -> o, y, g, b, v, Arrived at v with distance 5
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to r -> r, Arrived at r with distance 1
+Travelling to v -> o, y, g, b, v, Arrived at v with distance 5
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to r -> r, Arrived at r with distance 1
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to v -> o, y, g, b, v, Arrived at v with distance 5
+Travelling to g -> r, o, y, g, Arrived at g with distance 4
+Travelling to v -> b, v, Arrived at v with distance 2
+Travelling to g -> r, o, y, g, Arrived at g with distance 4
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to g -> o, y, g, Arrived at g with distance 3
+Travelling to o -> b, v, r, o, Arrived at o with distance 4
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to g -> o, y, g, Arrived at g with distance 3
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to g -> y, g, Arrived at g with distance 2
+Travelling to r -> b, v, r, Arrived at r with distance 3
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to g -> y, g, Arrived at g with distance 2
+Travelling to v -> b, v, Arrived at v with distance 2
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to r -> r, Arrived at r with distance 1
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to r -> r, Arrived at r with distance 1
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to g -> o, y, g, Arrived at g with distance 3
+Travelling to r -> b, v, r, Arrived at r with distance 3
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to v -> o, y, g, b, v, Arrived at v with distance 5
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to r -> b, v, r, Arrived at r with distance 3
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to g -> r, o, y, g, Arrived at g with distance 4
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to g -> r, o, y, g, Arrived at g with distance 4
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to r -> b, v, r, Arrived at r with distance 3
+Travelling to g -> o, y, g, Arrived at g with distance 3
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to g -> o, y, g, Arrived at g with distance 3
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to g -> y, g, Arrived at g with distance 2
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to o -> b, v, r, o, Arrived at o with distance 4
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to g -> y, g, Arrived at g with distance 2
+Travelling to o -> b, v, r, o, Arrived at o with distance 4
+Travelling to g -> y, g, Arrived at g with distance 2
+Travelling to v -> b, v, Arrived at v with distance 2
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to g -> r, o, y, g, Arrived at g with distance 4
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to o -> b, v, r, o, Arrived at o with distance 4
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to g -> y, g, Arrived at g with distance 2
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to v -> b, v, Arrived at v with distance 2
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to g -> o, y, g, Arrived at g with distance 3
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to r -> b, v, r, Arrived at r with distance 3
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to r -> r, Arrived at r with distance 1
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to v -> o, y, g, b, v, Arrived at v with distance 5
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to r -> r, Arrived at r with distance 1
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to g -> r, o, y, g, Arrived at g with distance 4
+Travelling to o -> b, v, r, o, Arrived at o with distance 4
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to g -> o, y, g, Arrived at g with distance 3
+Travelling to v -> b, v, Arrived at v with distance 2
+Travelling to r -> r, Arrived at r with distance 1
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to g -> y, g, Arrived at g with distance 2
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to r -> r, Arrived at r with distance 1
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to v -> b, v, Arrived at v with distance 2
+Travelling to g -> r, o, y, g, Arrived at g with distance 4
+Travelling to v -> b, v, Arrived at v with distance 2
+Travelling to g -> r, o, y, g, Arrived at g with distance 4
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to o -> b, v, r, o, Arrived at o with distance 4
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to g -> y, g, Arrived at g with distance 2
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to g -> o, y, g, Arrived at g with distance 3
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to o -> b, v, r, o, Arrived at o with distance 4
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to g -> o, y, g, Arrived at g with distance 3
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to g -> o, y, g, Arrived at g with distance 3
+Travelling to o -> b, v, r, o, Arrived at o with distance 4
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to g -> y, g, Arrived at g with distance 2
+Travelling to v -> b, v, Arrived at v with distance 2
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to v -> b, v, Arrived at v with distance 2
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to r -> b, v, r, Arrived at r with distance 3
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to g -> o, y, g, Arrived at g with distance 3
+Travelling to r -> b, v, r, Arrived at r with distance 3
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to g -> y, g, Arrived at g with distance 2
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to v -> o, y, g, b, v, Arrived at v with distance 5
+Travelling to g -> r, o, y, g, Arrived at g with distance 4
+Travelling to v -> b, v, Arrived at v with distance 2
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to r -> r, Arrived at r with distance 1
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to g -> o, y, g, Arrived at g with distance 3
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to r -> b, v, r, Arrived at r with distance 3
+Travelling to v -> o, y, g, b, v, Arrived at v with distance 5
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to g -> r, o, y, g, Arrived at g with distance 4
+Travelling to v -> b, v, Arrived at v with distance 2
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to v -> b, v, Arrived at v with distance 2
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to g -> y, g, Arrived at g with distance 2
+Travelling to o -> b, v, r, o, Arrived at o with distance 4
+Travelling to g -> y, g, Arrived at g with distance 2
+Travelling to r -> b, v, r, Arrived at r with distance 3
+Travelling to g -> o, y, g, Arrived at g with distance 3
+Travelling to o -> b, v, r, o, Arrived at o with distance 4
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to v -> b, v, Arrived at v with distance 2
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to g -> o, y, g, Arrived at g with distance 3
+Travelling to r -> b, v, r, Arrived at r with distance 3
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to g -> y, g, Arrived at g with distance 2
+Travelling to r -> b, v, r, Arrived at r with distance 3
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to g -> o, y, g, Arrived at g with distance 3
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to r -> r, Arrived at r with distance 1
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to v -> o, y, g, b, v, Arrived at v with distance 5
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to r -> r, Arrived at r with distance 1
+Travelling to v -> o, y, g, b, v, Arrived at v with distance 5
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to r -> b, v, r, Arrived at r with distance 3
+Travelling to g -> o, y, g, Arrived at g with distance 3
+Travelling to v -> b, v, Arrived at v with distance 2
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to g -> r, o, y, g, Arrived at g with distance 4
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to o -> b, v, r, o, Arrived at o with distance 4
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to r -> r, Arrived at r with distance 1
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to g -> y, g, Arrived at g with distance 2
+Travelling to v -> b, v, Arrived at v with distance 2
+Travelling to g -> r, o, y, g, Arrived at g with distance 4
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to o -> b, v, r, o, Arrived at o with distance 4
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to g -> y, g, Arrived at g with distance 2
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to r -> r, Arrived at r with distance 1
+Travelling to v -> o, y, g, b, v, Arrived at v with distance 5
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to g -> y, g, Arrived at g with distance 2
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to g -> o, y, g, Arrived at g with distance 3
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to r -> b, v, r, Arrived at r with distance 3
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to g -> o, y, g, Arrived at g with distance 3
+Travelling to v -> b, v, Arrived at v with distance 2
+Travelling to r -> r, Arrived at r with distance 1
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to g -> y, g, Arrived at g with distance 2
+Travelling to r -> b, v, r, Arrived at r with distance 3
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to o -> b, v, r, o, Arrived at o with distance 4
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to v -> b, v, Arrived at v with distance 2
+Travelling to g -> r, o, y, g, Arrived at g with distance 4
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to v -> o, y, g, b, v, Arrived at v with distance 5
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to g -> o, y, g, Arrived at g with distance 3
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to v -> o, y, g, b, v, Arrived at v with distance 5
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to v -> o, y, g, b, v, Arrived at v with distance 5
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to r -> r, Arrived at r with distance 1
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to v -> o, y, g, b, v, Arrived at v with distance 5
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to v -> b, v, Arrived at v with distance 2
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to g -> y, g, Arrived at g with distance 2
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to r -> r, Arrived at r with distance 1
+Travelling to v -> o, y, g, b, v, Arrived at v with distance 5
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to v -> o, y, g, b, v, Arrived at v with distance 5
+Travelling to g -> r, o, y, g, Arrived at g with distance 4
+Travelling to v -> b, v, Arrived at v with distance 2
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to v -> o, y, g, b, v, Arrived at v with distance 5
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to g -> r, o, y, g, Arrived at g with distance 4
+Travelling to r -> b, v, r, Arrived at r with distance 3
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to g -> r, o, y, g, Arrived at g with distance 4
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to g -> y, g, Arrived at g with distance 2
+Travelling to r -> b, v, r, Arrived at r with distance 3
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to g -> r, o, y, g, Arrived at g with distance 4
+Travelling to r -> b, v, r, Arrived at r with distance 3
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to g -> o, y, g, Arrived at g with distance 3
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to v -> b, v, Arrived at v with distance 2
+Travelling to g -> r, o, y, g, Arrived at g with distance 4
+Travelling to o -> b, v, r, o, Arrived at o with distance 4
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to g -> y, g, Arrived at g with distance 2
+Travelling to o -> b, v, r, o, Arrived at o with distance 4
+Travelling to g -> y, g, Arrived at g with distance 2
+Travelling to r -> b, v, r, Arrived at r with distance 3
+Travelling to g -> o, y, g, Arrived at g with distance 3
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to g -> y, g, Arrived at g with distance 2
+Travelling to v -> b, v, Arrived at v with distance 2
+Travelling to g -> r, o, y, g, Arrived at g with distance 4
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to o -> b, v, r, o, Arrived at o with distance 4
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to g -> y, g, Arrived at g with distance 2
+Travelling to r -> b, v, r, Arrived at r with distance 3
+Travelling to g -> o, y, g, Arrived at g with distance 3
+Travelling to r -> b, v, r, Arrived at r with distance 3
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to v -> o, y, g, b, v, Arrived at v with distance 5
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to o -> b, v, r, o, Arrived at o with distance 4
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to v -> b, v, Arrived at v with distance 2
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to r -> b, v, r, Arrived at r with distance 3
+Travelling to v -> o, y, g, b, v, Arrived at v with distance 5
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to r -> r, Arrived at r with distance 1
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to v -> b, v, Arrived at v with distance 2
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to g -> r, o, y, g, Arrived at g with distance 4
+Travelling to o -> b, v, r, o, Arrived at o with distance 4
+Travelling to g -> y, g, Arrived at g with distance 2
+Travelling to r -> b, v, r, Arrived at r with distance 3
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to g -> y, g, Arrived at g with distance 2
+Travelling to r -> b, v, r, Arrived at r with distance 3
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to g -> o, y, g, Arrived at g with distance 3
+Travelling to v -> b, v, Arrived at v with distance 2
+Travelling to r -> r, Arrived at r with distance 1
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to v -> o, y, g, b, v, Arrived at v with distance 5
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to v -> b, v, Arrived at v with distance 2
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to r -> r, Arrived at r with distance 1
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to g -> r, o, y, g, Arrived at g with distance 4
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to r -> b, v, r, Arrived at r with distance 3
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to v -> o, y, g, b, v, Arrived at v with distance 5
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to g -> r, o, y, g, Arrived at g with distance 4
+Travelling to r -> b, v, r, Arrived at r with distance 3
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to o -> b, v, r, o, Arrived at o with distance 4
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to r -> b, v, r, Arrived at r with distance 3
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to r -> b, v, r, Arrived at r with distance 3
+Travelling to g -> o, y, g, Arrived at g with distance 3
+Travelling to o -> b, v, r, o, Arrived at o with distance 4
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to r -> b, v, r, Arrived at r with distance 3
+Travelling to v -> o, y, g, b, v, Arrived at v with distance 5
+Travelling to g -> r, o, y, g, Arrived at g with distance 4
+Travelling to o -> b, v, r, o, Arrived at o with distance 4
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to g -> y, g, Arrived at g with distance 2
+Travelling to v -> b, v, Arrived at v with distance 2
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to v -> b, v, Arrived at v with distance 2
+Travelling to g -> r, o, y, g, Arrived at g with distance 4
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to g -> y, g, Arrived at g with distance 2
+Travelling to b -> b, Arrived at b with distance 1
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to v -> y, g, b, v, Arrived at v with distance 4
+Travelling to r -> r, Arrived at r with distance 1
+Travelling to g -> o, y, g, Arrived at g with distance 3
+Travelling to v -> b, v, Arrived at v with distance 2
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to r -> v, r, Arrived at r with distance 2
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to o -> o, Arrived at o with distance 1
+Travelling to b -> y, g, b, Arrived at b with distance 3
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to v -> v, Arrived at v with distance 1
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to o -> r, o, Arrived at o with distance 2
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to v -> o, y, g, b, v, Arrived at v with distance 5
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to v -> b, v, Arrived at v with distance 2
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to o -> v, r, o, Arrived at o with distance 3
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to b -> o, y, g, b, Arrived at b with distance 4
+The robot travelled a distance of 3790! But it's not enough. Recalculating instructions...
+
+Instructions recalculated:
+vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggoooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooorrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr
+
+Retraversing...
+Travelling to v -> o, y, g, b, v, Arrived at v with distance 5
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to v -> r, o, y, g, b, v, Arrived at v with distance 6
+Travelling to b -> r, o, y, g, b, Arrived at b with distance 5
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to b -> v, r, o, y, g, b, Arrived at b with distance 6
+Travelling to g -> v, r, o, y, g, Arrived at g with distance 5
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to g -> b, v, r, o, y, g, Arrived at g with distance 6
+Travelling to o -> b, v, r, o, Arrived at o with distance 4
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to o -> y, g, b, v, r, o, Arrived at o with distance 6
+Travelling to r -> y, g, b, v, r, Arrived at r with distance 5
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+Travelling to r -> o, y, g, b, v, r, Arrived at r with distance 6
+The robot travelled a distance of 6408!
